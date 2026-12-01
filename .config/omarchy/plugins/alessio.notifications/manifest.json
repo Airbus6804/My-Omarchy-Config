@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "alessio.notifications",
+  "name": "My Notifications",
+  "version": "1.0.0",
+  "author": "alessio",
+  "description": "Bell button that lists the recent notifications from the Omarchy notification history",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "My Notifications",
+    "description": "Recent notifications as a list, plus Do Not Disturb",
+    "category": "System",
+    "allowMultiple": false
+  }
+}

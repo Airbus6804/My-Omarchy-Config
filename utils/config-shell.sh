@@ -13,11 +13,14 @@ if [[ -d "$SCRIPT_DIR/../.config/omarchy/plugins" ]]; then
 fi
 
 if command -v omarchy >/dev/null 2>&1; then
+  # Newly copied plugins must be known to the shell before they can be enabled.
+  omarchy-shell shell rescanPlugins >/dev/null 2>&1 || true
   # Keep the built-in menu plugin: cloning it breaks the Apps submenu.
   omarchy plugin disable alessio.menu 2>/dev/null || true
   omarchy plugin enable omarchy.menu 2>/dev/null || true
   omarchy plugin enable alessio.workspaces 2>/dev/null || true
   omarchy plugin enable omarchy.media 2>/dev/null || true
+  omarchy plugin enable alessio.notifications 2>/dev/null || true
   omarchy plugin disable omarchy.workspaces 2>/dev/null || true
 
   python3 "$SCRIPT_DIR/patch-bar-tooltips.py"

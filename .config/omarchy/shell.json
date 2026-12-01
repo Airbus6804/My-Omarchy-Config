@@ -82,6 +82,10 @@
         {
           "id": "alessio.power",
           "tooltip": "Power & battery\n\nLeft: panel · Right: toggle percentage"
+        },
+        {
+          "id": "alessio.notifications",
+          "tooltip": "Notifications\n\nLeft: list · Right: Do Not Disturb"
         }
       ]
     }
